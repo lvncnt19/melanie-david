@@ -206,7 +206,7 @@ events:
   button_text: Voir tous les événements
   cards:
     - image: assets/images/jaifaim.png
-      meta: "10H30 devant la mairie de Brive-la-gailarde "
+      meta: 10H30 à la plaine des jeux de Tujac
       title: "#JAIFAIMJEMANGE2026"
       link_href: https://www.jaifaimjemange.fr/inscription-2025
       link_text: Découvrir l'événement
