@@ -1,11 +1,12 @@
 site_url: https://lelienparental.fr
 meta:
-  page_title: Le Lien Parental — Accompagnement parental
+  page_title: Le Lien Parental — Accompagnement parental & Photographie
   description: J'accompagne les futurs et nouveaux parents ainsi que les enfants
-    avec douceur, écoute et bienveillance de la grossesse au post-partum.
+    avec douceur, écoute et bienveillance & j'immortalise leurs souvenirs. De la
+    grossesse au post-partum.
 og:
   image_path: assets/images/dsc03643.jpg
-  image_alt: Le lien parental — accompagnement parental
+  image_alt: Le lien parental — accompagnement parental & photographie
 schema:
   name: Le lien parental
   description: "Accompagnement parental : soutien à la parentalité, ateliers
@@ -16,7 +17,7 @@ brand:
   title: Le lien parental
   tag: Accompagner avec douceur
 hero:
-  kicker: Accompagnement parental
+  kicker: "Accompagnement parental & photographe de vos moments "
   title: Le lien parental
   lead: "Soutenir, écouter et accompagner chaque famille dans son propre rythme. "
   image: assets/images/dsc02253_vsco.jpg
