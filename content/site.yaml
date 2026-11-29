@@ -148,7 +148,10 @@ services:
       text: "Chaque séance comprend une galerie complète de 30 photographies minimum,
         soigneusement sélectionnées et retouchées, livrées via une galerie
         privée. "
-      more: "Les accessoires de décoration sont compris dans les tarifs affichés. "
+      more: >-
+        Les accessoires de décoration sont compris dans les tarifs affichés. 
+
+        Séance couple : 120e Séance grossesse : 120e  Séance famille - Parents & enfants : 140e Séance famille - Groupe de 6 à 8 personnes : 200e Séance naissance : 120e (spéciale allaitement incluse) / Spéciale bain enveloppé (prix du bain + 20 euros) / poing petit cocon sur devis  Événements familiaux sur devis 
       link_text: En savoir plus →
 tarifs:
   kicker: Les tarifs
