@@ -143,15 +143,12 @@ services:
         Chaque session de massage est discutée en amont pour définir avec vous quels sont vos besoins, le rythme attendu et votre vécu concernant le toucher et les zones devenues ou restées sensibles. Nous pourrons également échanger autour du post-partum, de la grossesse et de la parentalité. 
       link_text: En savoir plus →
     - image: assets/images/dsc04022.jpg
-      image_alt: "Les packs "
-      title: Les packs
-      text: "Des formules à composer selon vos besoins : naissance, grossesse,
-        sommeil."
-      more: >-
-        Les différents types de packs proposés peuvent être à composer. Pour
-        cela, n'hésitez pas à me contacter pour faire votre sélection.
-
-        Actuellement, les packs sont les suivants : pack naissance à composer (bain enveloppé + atelier de massage bébé ou atelier de portage) / pack femme enceinte (2 massages prénataux d'1h) / Pack sommeil (2 séances d'accompagnement avec suivi sommeil et une intervention à domicile d'une heure).
+      image_alt: Les photographies
+      title: Les photographies
+      text: "Chaque séance comprend une galerie complète de 30 photographies minimum,
+        soigneusement sélectionnées et retouchées, livrées via une galerie
+        privée. "
+      more: "Les accessoires de décoration sont compris dans les tarifs affichés. "
       link_text: En savoir plus →
 tarifs:
   kicker: Les tarifs
@@ -191,6 +188,13 @@ tarifs:
     - label: Massages périnataux (post ou pré natal)
       amount: 80&nbsp;€
       detail: "1h de massage ou 1H30 : 100€"
+    - detail: "Séance couple : 120e Séance grossesse : 120e  Séance famille - Parents
+        & enfants : 140e Séance famille - Groupe de 6 à 8 personnes : 200e
+        Séance naissance : 120e (spéciale allaitement incluse) / Spéciale bain
+        enveloppé (prix du bain + 20 euros) / poing petit cocon sur
+        devis  Événements familiaux sur devis "
+      label: "Photographie "
+      amount: "Tarifs en détails "
 events:
   kicker: Événements & ateliers
   title: Les prochains rendez-vous
